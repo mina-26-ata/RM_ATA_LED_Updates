@@ -1,1 +1,6 @@
-{"apkUrl":"https://github.com/mina-26-ata/RM_ATA_LED_Updates/releases/download/v3.11/RM_ATA_LED.apk","versionCode":32,"versionName":"3.11","notes":"تحديث v3.11: تحسين استقرار اتصال البلوتوث BLE مع بوردة ESP32 DIP-30 Type-C (مهلة تهدئة بعد البحث، إعادة محاولة تلقائية لخطأ GATT 133، مؤقت أمان لـ MTU، وتحديث فيرموير OTA المدمج إلى 1.5.25-ota)."}
+{
+    "versionCode": 33,
+    "versionName": "3.12",
+    "apkUrl": "https://github.com/mina-26-ata/RM_ATA_LED_Updates/releases/download/v3.12/RM_ATA_LED.apk",
+    "notes": "تحديث v3.12: توافق كامل مع توصيل الفانوسين (المصفوفتين WS2812B) على التوالي (الفانوس الأيسر 0..N-1 والفانوس الأيمن N..2N-1) مع تحديث فيرموير OTA المدمج إلى 1.5.26-ota لجميع البوردات (ESP32 DIP-30 وESP32-S3 وESP8266)، وضبط تمركز العيون بدون تداخل بين الفانوسين، وتحسين عرض خريطة الرسم والوسائط والمصفوفات العريضة (مثل 48×9 = 384 ليد)."
+}
